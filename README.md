@@ -7,7 +7,7 @@
 <a href="https://waterdrop26651.github.io/">
   <img src="https://img.shields.io/badge/Homepage-waterdrop26651.github.io-0d9488?style=for-the-badge&logo=github&logoColor=white" alt="Academic Homepage" />
 </a>
-<a href="mailto:2022302111349@whu.edu.cn">
+<a href="mailto:zihaowang5@link.cuhk.edu.cn">
   <img src="https://img.shields.io/badge/Email-2022302111349%40whu.edu.cn-0d9488?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
