@@ -2,7 +2,6 @@
 
 # Zihao Wang
 
-*M.Phil. student in Artificial Intelligence · The Chinese University of Hong Kong, Shenzhen*
 
 <a href="https://waterdrop26651.github.io/">
   <img src="https://img.shields.io/badge/Homepage-waterdrop26651.github.io-0d9488?style=for-the-badge&logo=github&logoColor=white" alt="Academic Homepage" />
