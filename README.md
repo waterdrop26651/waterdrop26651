@@ -22,4 +22,4 @@ I am an M.Phil. student at the **School of Artificial Intelligence**, The Chines
 - **M.Phil. in Artificial Intelligence (Expected)**, The Chinese University of Hong Kong, Shenzhen (2026.09 – 2028.06)
 - **B.Eng. in Artificial Intelligence**, Wuhan University (2022.09 – 2026.06)
 
-My research focuses on **speech language models (SLM)**, **emotion understanding and generation**, and **interactive models**. During my undergraduate years, I worked on the safety of multimodal large language models — especially representation-level calibration and steering ([MMAligner](https://arxiv.org/abs/2608.05909), **ACM CCS 2026**).
+
